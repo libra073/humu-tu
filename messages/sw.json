@@ -1,0 +1,68 @@
+{
+    "HomePage": {
+        "title": "Karibu Humu tu",
+        "subtitle": "Tafuta nani yuko single mtaani kwako",
+        "getStarted": "Anza Sasa",
+        "viewDemo": "Angalia Demo",
+        "alreadyHaveAccount": "Tayari una account?",
+        "loginHere": "Ingia hapa",
+        "freeTrialBadge": "Jaribio la Bure kwa Masaa 24",
+        "whyTitle": "Kwa Nini Humu tu?",
+        "feature1Title": "Jirani Halisi",
+        "feature1Desc": "Ona tu watu walio karibu nawe (500m - 5km). Hakuna fake profiles kutoka mbali.",
+        "feature2Title": "Verified Profiles",
+        "feature2Desc": "Kila mtu anathibitishwa na selfie + ID + local vouch. Watu halisi tu.",
+        "feature3Title": "Premium Experience",
+        "feature3Desc": "Reels, Live streaming, Voice notes, na zaidi. Tsh 3,000 tu kwa mwezi.",
+        "readyTitle": "Tayari Kuanza?",
+        "readySubtitle": "Jiunge na maelfu ya watu wanaotafuta mapenzi mtaani mwao.",
+        "openAccount": "Fungua Account Yako",
+        "hyperLocal": "Hyper-local",
+        "verified": "Verified",
+        "realPeople": "Real People",
+        "instantChat": "Instant Chat"
+    },
+    "Navigation": {
+        "home": "Nyumbani",
+        "reels": "Reels",
+        "chat": "Chat",
+        "live": "Live",
+        "setup": "Mpangilio"
+    },
+    "Common": {
+        "loading": "Inapakia...",
+        "error": "Kuna tatizo limetokea",
+        "retry": "Jaribu tena",
+        "save": "Hifadhi",
+        "cancel": "Ghairi",
+        "back": "Rudi"
+    },
+    "Feed": {
+        "title": "Jirani Yako Ni Nani?",
+        "subtitle": "Ruhusu location ili kuona watu wa karibu nawe (500m - 5km).",
+        "allowLocation": "Ruhusu Location",
+        "distance": "Umbali"
+    },
+    "LiveStream": {
+        "startLive": "Anza Live Stream",
+        "watching": "Wanatazama",
+        "endStream": "Maliza Stream",
+        "description": "Nenda live kujiunga na majirani zako sasa hivi!"
+    },
+    "ReelPlayer": {
+        "neighbor": "Jirani"
+    },
+    "ProfileSetup": {
+        "title": "Mpangilio wa Profaili",
+        "selfieLabel": "Selfie yako (Live)",
+        "nameLabel": "Jina",
+        "ageLabel": "Umri",
+        "bioLabel": "Maelezo",
+        "locationLabel": "Eneo",
+        "save": "Hifadhi Profaili"
+    },
+    "Chat": {
+        "placeholder": "Andika ujumbe...",
+        "send": "Tuma"
+    }
+}

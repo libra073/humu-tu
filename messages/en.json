@@ -1,0 +1,68 @@
+{
+    "HomePage": {
+        "title": "Welcome to Humu tu",
+        "subtitle": "Find who's single in your plot",
+        "getStarted": "Get Started",
+        "viewDemo": "View Demo",
+        "alreadyHaveAccount": "Already have an account?",
+        "loginHere": "Login here",
+        "freeTrialBadge": "24-Hour Free Trial",
+        "whyTitle": "Why Humu tu?",
+        "feature1Title": "Real Neighbors",
+        "feature1Desc": "See only people near you (500m - 5km). No fake profiles from far away.",
+        "feature2Title": "Verified Profiles",
+        "feature2Desc": "Everyone verified with selfie + ID + local vouch. Real people only.",
+        "feature3Title": "Premium Experience",
+        "feature3Desc": "Reels, Live streaming, Voice notes, and more. Only Tsh 3,000 per month.",
+        "readyTitle": "Ready to Start?",
+        "readySubtitle": "Join thousands looking for love in their neighborhood.",
+        "openAccount": "Open Your Account",
+        "hyperLocal": "Hyper-local",
+        "verified": "Verified",
+        "realPeople": "Real People",
+        "instantChat": "Instant Chat"
+    },
+    "Navigation": {
+        "home": "Home",
+        "reels": "Reels",
+        "chat": "Chat",
+        "live": "Live",
+        "setup": "Setup"
+    },
+    "Common": {
+        "loading": "Loading...",
+        "error": "Something went wrong",
+        "retry": "Retry",
+        "save": "Save",
+        "cancel": "Cancel",
+        "back": "Back"
+    },
+    "Feed": {
+        "title": "Who is your neighbor?",
+        "subtitle": "Allow location to see people near you (500m - 5km).",
+        "allowLocation": "Allow Location",
+        "distance": "Distance"
+    },
+    "LiveStream": {
+        "startLive": "Start Live Stream",
+        "watching": "Watching",
+        "endStream": "End Stream",
+        "description": "Go live to connect with your neighbors instantly!"
+    },
+    "ReelPlayer": {
+        "neighbor": "Neighbor"
+    },
+    "ProfileSetup": {
+        "title": "Setup Profile",
+        "selfieLabel": "Your Selfie (Live)",
+        "nameLabel": "Name",
+        "ageLabel": "Age",
+        "bioLabel": "Bio",
+        "locationLabel": "Location",
+        "save": "Save Profile"
+    },
+    "Chat": {
+        "placeholder": "Type a message...",
+        "send": "Send"
+    }
+}
